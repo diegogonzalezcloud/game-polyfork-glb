@@ -1,0 +1,20 @@
+# Drawing World (Mundo de Dibujos / Mondo dei Disegni)
+
+> Free web game (three.js + Rapier physics) where you walk, punch and break things with 3D characters made from drawings, in scenarios built with Polyfork. Interface in Spanish, English and Italian with a built-in guide. MIT licence for the code.
+
+- Play: https://diegogonzalezcloud.github.io/game-polyfork-glb/
+- Source: https://github.com/diegogonzalezcloud/game-polyfork-glb
+- Author: Diego González Pascual
+
+## Use it
+
+- Open the page and pick a character (GLB models in personajes/, listed in personajes/personajes.json).
+- Scenarios marked 🌐 are built from Polyfork (https://polyfork.dev) and need a free Polyfork API key (https://polyfork.dev/account), pasted in the app and stored only in the browser.
+
+## Code
+
+- js/main.js (game loop), js/scene.js and js/world.js (scenario), js/actor.js (characters), js/physics.js (Rapier), js/polyfork.js (Polyfork API), js/online.js, js/save.js, js/i18n.js.
+
+## Licences
+
+Polyfork models, scenarios and animations (CC BY 4.0 or Polyfork licence) are not included in the repository; they are fetched from polyfork.dev while playing. Physics: Rapier. 3D: three.js.
